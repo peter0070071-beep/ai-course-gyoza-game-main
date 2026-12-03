@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "吳宗憲",
+    "intro": "午餐只花今天的零用錢",
+    "budget": 55,
+    "wants": ["招牌鍋貼"],
+    "hates": null,
+    "days": [1, 2, 4],
+    "count": 8,
+    "lines": {
+      "bought": "剛好夠買，午餐有了！",
+      "hated_on_menu": "我今天先去別家。",
+      "not_on_menu": "今天沒賣招牌喔？",
+      "sold_out": "招牌賣光了，下次早點來。",
+      "too_expensive": "這超過我的午餐預算了。"
+    }
+  },
+  {
+    "name": "曾國城",
+    "intro": "下堂課快開始了",
+    "budget": 95,
+    "wants": ["韭菜鍋貼", "紅茶"],
+    "hates": "酸辣湯",
+    "days": [1, 3, 5],
+    "count": 6,
+    "lines": {
+      "bought": "買到了，還趕得上課！",
+      "hated_on_menu": "有酸辣湯，我去別家。",
+      "not_on_menu": "今天菜單沒有我想吃的。",
+      "sold_out": "賣完了，我先去上課。",
+      "too_expensive": "超過預算，我先走了。"
+    }
+  },
+  {
+    "name": "胡瓜",
+    "intro": "想吃鍋貼再喝碗熱湯",
+    "budget": 120,
+    "wants": ["玉米鍋貼", "酸辣湯"],
+    "hates": "豆漿",
+    "days": [2, 3, 4, 5],
+    "count": 5,
+    "lines": {
+      "bought": "午休有熱食，真好。",
+      "hated_on_menu": "有豆漿，我今天先不進去。",
+      "not_on_menu": "今天沒賣我想吃的口味。",
+      "sold_out": "賣完了，明天再來看看。",
+      "too_expensive": "超過預算，今天先算了。"
+    }
+  }
+]
